@@ -1,9 +1,7 @@
-# Resume
+# Ambesh Shekhar’s résumé
 
-A glimpse of my CV:
+- [View the résumé](https://ambityga.dev/resume/)
+- [Open the PDF on Google Drive](https://drive.google.com/file/d/1Qrac7ffg-jfxP9Z7YYjj3BhWXTrzqJGh/view?usp=drive_link)
 
-![Resume.pdf](/img/cvWin.png)
-
-Grab the pdf version of my resume [here](https://bit.ly/2zeQAwl)
-
-This is an online version of my CV. It's a repo by Brittany Chiang. Kudos to her.
+The GitHub Pages version is served at [ambityga.github.io/resume](https://ambityga.github.io/resume/).
+The original web résumé was based on Brittany Chiang’s work.
